@@ -172,3 +172,48 @@ a{color:inherit;text-decoration:none}
 .contact-card strong{font-size:.86rem;font-weight:600;color:#e0eafa;overflow-wrap:anywhere}
 .contact-arrow{margin-left:auto;color:#8db8ff}
 .contact-note{font-size:.82rem;color:#91a6c4;margin-top:27px!important}
+
+
+<!-- Project 3: Flappy Bird Game -->
+<article class="project-card">
+
+  <div class="project-visual bird-visual">
+    <div class="pixel-sun"></div>
+    <div class="pixel-bird">🐦</div>
+    <div class="pixel-pipe pipe-one"></div>
+    <div class="pixel-pipe pipe-two"></div>
+    <span class="visual-caption">FLAPPY BIRD GAME</span>
+  </div>
+
+  <div class="project-body">
+    <p class="project-type">GAME DEVELOPMENT</p>
+
+    <h3>Flappy Bird Game</h3>
+
+    <p>
+      Developed a Flappy Bird game where players control a bird
+      to navigate through obstacles. The game focuses on player
+      movement, obstacle avoidance and score tracking.
+    </p>
+
+    <div class="tag-list">
+      <span>Python</span>
+      <span>Pygame</span>
+      <span>Game Logic</span>
+    </div>
+
+    <p class="project-footnote">
+      Implemented bird movement, obstacle generation,
+      collision detection and scoring mechanics.
+    </p>
+
+    <a class="text-link"
+       href="https://github.com/tejaswinitanneru/FlappyBird_Game"
+       target="_blank"
+       rel="noreferrer">
+      Flappy Bird GitHub Repository <span>↗</span>
+    </a>
+  </div>
+
+</article>
+
